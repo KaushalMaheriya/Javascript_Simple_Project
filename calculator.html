@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <style>
+        #maincontainer{
+            background-color: rgb(20, 18, 18);
+            width: 250px;
+            border: 2px solid black;
+            height: 270px;
+            border-radius:18px ;
+            margin: 10% 35%;
+            padding: 20px 0px;
+        }
+        button{
+            background-color: aliceblue;
+            border-radius: 10px;
+            font-size: 19px;
+            padding: 10px;
+        }
+        input{
+            padding: 10px;
+            margin: 10px;
+            width: 80%;
+        }
+        .row{
+            margin:2px  ;
+            display: flex;
+            
+            justify-content: space-around;
+            margin-left: 20px;
+        }
+
+    </style>
+
+</head>
+<body>
+    <div id="maincontainer" >
+        <input name="input" id="display">
+
+        <div class="row">
+          <button onclick="getvalue(7)">7</button>
+          <button onclick="getvalue(8)">8</button>
+          <button onclick="getvalue(9)">9</button>
+          <button onclick="getvalue('*')">X</button>
+        </div>
+        <div class="row">
+          <button onclick="getvalue(4)">4</button>
+          <button onclick="getvalue(5)">5</button>
+          <button onclick="getvalue(6)">6</button>
+          <button onclick="getvalue('-')">-</button>
+        </div>
+        <div class="row">
+          <button onclick="getvalue(1)">1</button>
+          <button onclick="getvalue(2)">2</button>
+          <button onclick="getvalue(3)">3</button>
+          <button onclick="getvalue('+')">+</button>
+        </div>
+        <div class="row">
+          <button onclick="clean()">C</button>
+          <button onclick="getvalue(0)">0</button>
+          <button onclick="getvalue('.')">.</button>
+          <button onclick="result('=')">=</button>
+        </div>
+        </div>
+
+ <script>
+   
+   let value= document.getElementById('display')
+   const getvalue= (a) => {
+    console.log(a)
+    display.value += a
+    }
+   
+    const result =(a)=>{
+     display.value = eval(display.value)
+    }
+
+    const clean=()=>{
+      display.value=' '
+    }
+ </script>
+</body>
+</html>
